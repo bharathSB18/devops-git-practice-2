@@ -12,3 +12,6 @@ jobs:
 
       - name: Show current date
         run: date
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
