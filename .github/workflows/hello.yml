@@ -9,3 +9,6 @@ jobs:
     steps:
       - name: Print DevOps message
         run: echo "Hello DevOps! My first GitHub Actions workflow."
+
+      - name: Show current date
+        run: date
